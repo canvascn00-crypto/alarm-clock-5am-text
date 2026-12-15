@@ -4,7 +4,7 @@
 import os
 from pathlib import Path
 
-TEXT = 'I am awake, the room is awake, and your excuses have been marked as read.'
+TEXT = 'I am awake, the room is awake, and your excuses were marked as read an hour ago.'
 
 def validate(text: str) -> None:
     """Enforce the format: one line, 1-140 characters, ending in a period."""
